@@ -12,7 +12,7 @@ title: Team
 
 
 
-## Core Members
+## Group Members
 
 #### Professor Elaine Crooks
 <img src="https://qsimeng.github.io/wimacs/assets/img/e.png" alt="Name" style="width: 200px; height: auto; object-fit: cover; border-radius: 50%;">
@@ -105,11 +105,4 @@ UG Year 1: Samurah Rahman
 <img src="https://qsimeng.github.io/wimacs/assets/img/al.png" alt="Name" style="width: 200px; height: auto; object-fit: cover; border-radius: 50%;">
   
 **Description:** [Dr Alma Rahat](https://www.lboro.ac.uk/departments/compsci/staff/alma-rahat/) is a Reader in Data Science & Decision Intelligence at Loughborough University. He served as EDI Lead for the Department of Computer Science, Swansea University.
-
----
-
-### Former Member Dr Lu Zhang
-<img src="https://qsimeng.github.io/wimacs/assets/img/l.png" alt="Name" style="width: 200px; height: auto; object-fit: cover; border-radius: 50%;">
-  
-**Description:** [Dr Lu Zhang](https://www.lborolondon.ac.uk/staff/lu-zhang/) is Lecturer in AI at Loughborough University, London.
 
